@@ -1,3 +1,4 @@
+```
 # Packaging notes
 
 # Generate a new tag
@@ -12,3 +13,4 @@ python setup.py register -r pypi
 
 # Run to update
 python setup.py sdist upload -r pypi
+```
